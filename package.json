@@ -33,12 +33,12 @@
   "devDependencies": {
     "@typescript-eslint/eslint-plugin": "^8.59.0",
     "@typescript-eslint/parser": "^8.59.0",
-    "@vitest/coverage-v8": "^4.1.5",
+    "@vitest/coverage-v8": "^4.1.12",
     "eslint": "^10.2.1",
     "eslint-plugin-powerbi-visuals": "^1.1.1",
     "powerbi-visuals-api": "^5.11.0",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.5"
+    "vitest": "^4.1.12"
   },
   "optionalDependencies": {
     "fsevents": "*"
